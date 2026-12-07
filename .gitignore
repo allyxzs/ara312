@@ -1,0 +1,5 @@
+bin/
+obj/
+*.ali
+*.o
+.DS_Store
