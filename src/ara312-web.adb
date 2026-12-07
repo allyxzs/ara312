@@ -102,7 +102,7 @@ package body Ara312.Web is
          end if;
          Append (Output, """");
          Append (Output, Json_Escape (To_String (R.Steps (I))));
-         Append (Output, """);
+         Append (Output, """");
       end loop;
       Append (Output, "]}");
       return To_String (Output);
