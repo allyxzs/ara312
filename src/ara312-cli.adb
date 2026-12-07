@@ -12,7 +12,7 @@ package body Ara312.CLI is
    Banner : constant String :=
      ASCII.LF &
      "    ___    __   ___       ____   __   ___" & ASCII.LF &
-     "   /   |  / /  /   |     |__  / / /  /__ " & ASCII.LF &
+     "   /   |  / /  /   |     |__  / / /  /__ \" & ASCII.LF &
      "  / /| | / /  / /| |      /_ < / /   __/ /" & ASCII.LF &
      " / ___ |/ /__ / ___ |    ___/ / /__ / __/ " & ASCII.LF &
      "/_/  |_/____//_/  |_|   /____/_____/____/ " & ASCII.LF &
