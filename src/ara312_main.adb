@@ -1,5 +1,6 @@
 --  Ponto de entrada do ARA 312.
 --  Uso: ara312 "combinação de 10 tomados 3 a 3" | ara312 | ara312 --serve
+--  (Comentário para o GitHub recalcular as linguagens do repositório.)
 
 with Ada.Command_Line;
 with Ada.Strings.Unbounded;
